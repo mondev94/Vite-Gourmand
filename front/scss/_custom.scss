@@ -1,0 +1,15 @@
+// Custom.scss
+// Option A: Include all of Bootstrap
+
+// Include any default variable overrides here (though functions won’t be available)
+$primary: #631F2B; 
+$accent: #E7BB77; 
+$dark: #444444; 
+$bg_dark: #2E2320; 
+$secondary: #E09883; 
+$success: #146633;
+$body-bg:  rgb(233, 227, 227);
+$color-paper: #767676; 
+@import "../node_modules/bootstrap/scss/bootstrap";
+
+// Then add additional custom code here
